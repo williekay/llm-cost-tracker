@@ -1,0 +1,12 @@
+services:
+  llm-cost-tracker:
+    build: .
+    image: llm-cost-tracker:local
+    environment:
+      LCT_DATABASE_PATH: "/data/llm-cost-tracker.db"
+      LCT_LOG_LEVEL: "INFO"
+    volumes:
+      - app-data:/data
+
+volumes:
+  app-data:

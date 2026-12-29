@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "llm-cost-tracker"
-version = "0.1.0"
+version = "0.2.0"
 description = "Track LLM usage cost per project and day with budget alerts and CSV/JSON export"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -14,3 +14,6 @@ dependencies = []
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[project.scripts]
+llm-cost-tracker = "llm_cost_tracker.cli:main"
